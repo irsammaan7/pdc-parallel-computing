@@ -1,0 +1,3 @@
+﻿Suggested GitHub description:
+Parallel & distributed computing labs including OpenCL kernels.
+
